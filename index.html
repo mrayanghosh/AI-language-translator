@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Language Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌍 AI Language Translator</h1>
+
+        <!-- Dark Mode Button -->
+        <button id="themeBtn" onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+
+        <!-- Input Text -->
+        <textarea id="inputText" placeholder="Enter text here..."></textarea>
+
+        <!-- Voice Input -->
+        <button onclick="startListening()">
+            🎤 Speak
+        </button>
+
+        <!-- Language Selection -->
+        <div class="languages">
+
+            <!-- Source Language -->
+            <select id="sourceLanguage"></select>
+
+            <!-- Swap Button -->
+            <button id="swapBtn" onclick="swapLanguages()">
+                ⇄
+            </button>
+
+            <!-- Target Language -->
+            <select id="targetLanguage"></select>
+
+        </div>
+
+        <!-- Translate -->
+        <button id="translateBtn" onclick="translateText()">
+    🌐 Translate
+</button>
+        <!-- Output -->
+        <h2>Translated Text</h2>
+
+        <textarea id="outputText" readonly></textarea>
+
+        <!-- History -->
+        <h2>📜 Translation History</h2>
+
+        <ul id="historyList"></ul>
+
+        <!-- Bottom Buttons -->
+        <div class="actionButtons">
+
+            <button onclick="copyText()">
+                📋 Copy
+            </button>
+
+            <button onclick="speakText()">
+                🔊 Speak
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Load Languages First -->
+    <script src="languages.js"></script>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
